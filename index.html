@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Almira Saskia Yunus - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #f7dfe8, #f1e8dd);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fffaf7;
+            border-radius: 18px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            overflow: hidden;
+            animation: fadeIn 0.9s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            background: linear-gradient(135deg, #e8b3c8, #d8a796);
+            text-align: center;
+            color: white;
+            padding: 60px 40px;
+        }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid white;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+            margin-bottom: 20px;
+            transition: .3s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            font-size: 2.6em;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            font-weight: 300;
+            margin-top: 5px;
+        }
+
+        section {
+            padding: 50px 40px;
+        }
+
+        section:nth-child(even) {
+            background: #f5f1ed;
+        }
+
+        h2 {
+            font-size: 1.9em;
+            color: #b78695;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(135deg, #e8b3c8, #d8a796);
+            bottom: -8px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        p, li {
+            line-height: 1.75;
+            color: #555;
+            font-size: 1.05em;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #e3b6c5;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        .card h3 {
+            color: #b78695;
+            margin-bottom: 8px;
+        }
+
+        .skill-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .badge {
+            background: linear-gradient(135deg, #e8b3c8, #d8a796);
+            color: white;
+            padding: 10px 22px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 0.9em;
+            transition: .3s;
+        }
+
+        .badge:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 7px 20px rgba(200,150,160,.35);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin-top: 25px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            background: linear-gradient(135deg, #e8b3c8, #d8a796);
+            text-decoration: none;
+            color: white;
+            padding: 14px 32px;
+            border-radius: 28px;
+            font-weight: 600;
+            transition: .3s;
+        }
+
+        .social-links a:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(200,150,160,.4);
+        }
+
+        footer {
+            background: #2b2b2b;
+            padding: 22px;
+            color: #ccc;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <!-- HEADER -->
+        <header>
+            <img src="profile.jpg" class="profile-img" alt="Foto Almira Saskia Yunus">
+            <h1>Almira Saskia Yunus</h1>
+            <p class="subtitle">Mahasiswa Teknologi Industri Pertanian | IPB University</p>
+        </header>
+
+        <!-- ABOUT -->
+        <section>
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya Almira Saskia Yunus (F3401241041), mahasiswa Teknologi Industri Pertanian IPB University. 
+                Saya merupakan pribadi yang komunikatif, bertanggung jawab, tangguh, dan mudah beradaptasi. 
+                Berpengalaman dalam kepanitiaan, organisasi, serta aktif dalam kegiatan seni budaya seperti tari Saman. 
+                Saya memiliki kemampuan leadership, manajemen waktu, dan motivasi belajar yang tinggi untuk terus berkembang.
+            </p>
+        </section>
+
+        <!-- INFORMATION -->
+        <section>
+            <h2>Informasi</h2>
+            <div class="info-grid">
+                <div class="card">
+                    <h3>Pendidikan</h3>
+                    <p>IPB University — Fakultas Teknologi Pertanian (2024 – Sekarang)</p>
+                    <p>SMA Negeri 1 Kota Bekasi — IPA (2021 – 2024)</p>
+                </div>
+
+                <div class="card">
+                    <h3>Lokasi</h3>
+                    <p>Bekasi, Jawa Barat</p>
+                </div>
+
+                <div class="card">
+                    <h3>Kontak</h3>
+                    <p>Email: saskialmira@apps.ipb.ac.id</p>
+                    <p>No. HP: 0813-1931-3007</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section>
+            <h2>Pengalaman</h2>
+            <div class="card">
+                <h3>University Committee — SAPAMABA, Sportivitin, FOA (2025 – Sekarang)</h3>
+                <ul>
+                    <li>Mengkoordinasi mahasiswa baru angkatan 62.</li>
+                    <li>Staff Event Hiburan pada Sportivitin.</li>
+                    <li>Staff Hubungan Masyarakat pada FOA.</li>
+                    <li>Berkontribusi dalam berbagai kegiatan fakultas dengan dedikasi tinggi.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Halim 77 — Captain of Saman Dance Team (2022 – 2023)</h3>
+                <ul>
+                    <li>Memimpin tim tari Saman dan mengatur jadwal latihan.</li>
+                    <li>Menyusun koreografi dan memastikan kualitas penampilan.</li>
+                    <li>Mendukung anggota dalam pengembangan keterampilan seni.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>OASIS 14 & 15 — Media Sponsorship & External Treasurer (2022 – 2023)</h3>
+                <ul>
+                    <li>Mengelola akun Instagram fundraising.</li>
+                    <li>Membuat konten promosi yang menarik dan interaktif.</li>
+                    <li>Mengelola laporan keuangan acara secara transparan.</li>
+                    <li>Aktif dalam kegiatan penggalangan dana dan pertunjukan seni.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section>
+            <h2>Keterampilan</h2>
+
+            <h3 style="margin-bottom: 10px;">Soft Skills</h3>
+            <div class="skill-badges">
+                <span class="badge">Teamwork</span>
+                <span class="badge">Communication</span>
+                <span class="badge">Responsible</span>
+                <span class="badge">Analytical Thinking</span>
+                <span class="badge">Attention to Detail</span>
+                <span class="badge">Adaptability</span>
+                <span class="badge">Time Management</span>
+            </div>
+
+            <h3 style="margin: 25px 0 10px;">Hard Skills</h3>
+            <div class="skill-badges">
+                <span class="badge">Microsoft Word</span>
+                <span class="badge">Microsoft Excel</span>
+                <span class="badge">Microsoft PowerPoint</span>
+                <span class="badge">Canva</span>
+                <span class="badge">Video Editing</span>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENT -->
+        <section>
+            <h2>Prestasi</h2>
+            <ul style="margin-top: 15px; padding-left: 20px;">
+                <li>Juara 1 Ratoeh Jaroe – Smart Cup IV Jakarta (2022)</li>
+                <li>Penampil Aksi Kolaborasi Kesetiakawanan Sosial Nasional (2022)</li>
+                <li>MC dan Instruktur Seni dalam Program Menali (2023)</li>
+                <li>Juara 2 Ratoeh Jaroe – Buahati Annual Festival (2024)</li>
+            </ul>
+        </section>
+
+        <!-- SOCIAL -->
+        <section>
+            <h2>Terhubung Dengan Saya</h2>
+            <div class="social-links">
+                <a href="mailto:saskialmira@apps.ipb.ac.id">Email</a>
+                <a href="https://www.instagram.com/almiraayns" target="_blank">Instagram</a>
+                <a href="https://www.tiktok.com/@hotmil0favo" target="_blank">TikTok</a>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <p>&copy; 2025 Almira Saskia Yunus — All Rights Reserved</p>
+        </footer>
+
+    </div>
+</body>
+</html>
